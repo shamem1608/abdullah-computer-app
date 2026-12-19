@@ -11,9 +11,9 @@
   "description": "আব্দুল্লাহ কম্পিউটার এন্ড ফটোস্ট্যাটের অনলাইন অর্ডার অ্যাপ",
   "icons": [
     {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
